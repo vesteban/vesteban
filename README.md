@@ -36,12 +36,12 @@ What I enjoy the most from my career is to work in different projects using diff
       <img src="https://images.credly.com/size/340x340/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="80"/><br/>
       <sub>Google Generative AI Leader</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="https://cdn.udex.services.sap.com/dds/design-tokens/assets/logos/sap-logo.svg" width="80"/><br/>
       <sub>SAP Commerce Cloud Business User</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="https://dev.java/assets/images/java-logo-vector.png" width="80"/><br/>
       <sub>Oracle Certified Professional Java SE 6 Programmer</sub>
